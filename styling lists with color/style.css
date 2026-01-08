@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+    color: brown;
+    margin-bottom: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 70px;
+}
+
+ul.a{
+    background: rgb(18, 214, 220);
+    padding: 20px;
+    margin-bottom: 30px;
+    
+}
+
+ul li{
+    list-style: circle inside;
+    background-color: blueviolet;
+    color: aliceblue;
+    margin-left: 25px; 
+    text-align: center;
+    font-size: 25px;
+}
+
+p{
+    text-align: center;
+    color: rgb(134, 23, 231);
+    margin-bottom: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+
+ol.b{
+    background: salmon;
+    padding: 20px;
+    
+}
+
+ol li{
+    list-style: circle;
+    background-color: mistyrose;
+    color: rgb(242, 23, 23);
+    margin-left: 20px; 
+    text-align: center;
+    font-size: 25px;
+}

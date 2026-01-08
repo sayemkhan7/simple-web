@@ -1,0 +1,91 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background: #1f2933;
+  color: white;
+  font-size: 28px;
+  text-align: center;
+  padding: 20px;
+}
+
+.nav {
+  background: #374151;
+  text-align: center;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  background: #111827;
+}
+
+.hero {
+  background: #e5e7eb;
+  padding: 40px;
+  text-align: center;
+}
+
+ul#a{
+    border: 2px solid rgb(52, 53, 53);
+    padding: 20px;
+    background-color: rgb(61, 66, 66);
+   
+}
+
+ul li{
+    list-style: circle outside;
+    background-color: #374151;
+    margin-right: 10px;
+    color: aliceblue;
+    margin: auto; 
+    text-align: center;
+    font-size: 25px;
+}
+
+.section {
+  padding: 30px;
+  text-align: center;
+}
+h2{
+    color: rgb(33, 33, 164);
+  text-decoration: underline rgb(13, 48, 152);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 30px;
+}
+
+
+.services td {
+  border: 1px solid #ddd;
+  padding: 20px;
+  text-align: center;
+}
+
+td h3{
+    color: rgb(232, 66, 16);
+  text-decoration: underline rgb(225, 128, 30);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 10x;
+}
+
+p{
+    font-style: italic;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer {
+  background: #1f2933;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
